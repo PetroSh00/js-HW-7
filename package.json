@@ -4,13 +4,16 @@
   "description": "Parcel + Handlebars project (products CRUD)",
   "scripts": {
     "dev": "parcel src/index.html",
-    "build": "parcel build src/index.html --public-url ./ --no-source-maps"
+    "build": "parcel build src/index.html --public-url ./ --no-source-maps",
+    "deploy": "gh-pages -d dist",
+    "deploy:build": "parcel build src/index.html --public-url ./ --no-source-maps && gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.16.4",
     "parcel-transformer-hbs": "^1.0.4"
   },
