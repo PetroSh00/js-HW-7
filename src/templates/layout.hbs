@@ -1,0 +1,37 @@
+<main class="container">
+  <h1 class="title">Products</h1>
+  <p class="notice">
+    Data is kept in memory only — it resets on page reload (no localStorage).
+  </p>
+
+  <form class="product-form" id="product-form">
+    <input
+      class="input"
+      type="text"
+      name="name"
+      placeholder="Product name"
+      required
+    />
+    <input
+      class="input"
+      type="number"
+      name="price"
+      placeholder="Price, $"
+      min="0"
+      step="0.01"
+      required
+    />
+    <input
+      class="input input--wide"
+      type="text"
+      name="description"
+      placeholder="Description"
+      required
+    />
+    <button class="btn btn--primary" type="submit">Add product</button>
+  </form>
+
+  <ul class="product-list"></ul>
+
+  <p class="empty" hidden>No products yet. Add the first one above.</p>
+</main>
