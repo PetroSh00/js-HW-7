@@ -27,6 +27,11 @@ npm run build        # збірка в dist/
 npm run deploy:build # збірка + публікація в гілку gh-pages
 ```
 
+Демо: https://petrosh00.github.io/js-HW-7/
+
+GitHub Pages віддає гілку `gh-pages` (не `main`, бо з `main` Jekyll показує
+лише README). У папці є `.nojekyll`, щоб Pages не обробляв збірку через Jekyll.
+
 ## Структура
 
 ```
